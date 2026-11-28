@@ -18,7 +18,7 @@ This analysis indentifies the demographic and behavioral profile of customers mo
 
 **2.Calculated field**:
 
-Created a calculated 
+Created a calculated **Age Bracket** column using **nested =IF()** logical formulas, grouping raw customer ages into structured demographic tiers to uncover clearer purchasing patterns 
 
 **Cleaned data**:
 <img width="1844" height="681" alt="bike_sales_cleaned_data" src="https://github.com/user-attachments/assets/18d53fd7-66b2-4384-abdc-89b757955c73" />
