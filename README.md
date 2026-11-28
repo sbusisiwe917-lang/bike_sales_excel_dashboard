@@ -18,12 +18,20 @@ This analysis indentifies the demographic and behavioral profile of customers mo
 
 **2.Calculated field**:
 
-Created a calculated **Age Bracket** column using **nested =IF()** logical formulas, grouping raw customer ages into structured demographic tiers to uncover clearer purchasing patterns 
+Created a calculated **Age Bracket** column using **nested =IF()** logical formulas, grouping raw customer ages into structured demographic tiers to uncover clear purchasing patterns .
 
 **Cleaned data**:
 <img width="1844" height="681" alt="bike_sales_cleaned_data" src="https://github.com/user-attachments/assets/18d53fd7-66b2-4384-abdc-89b757955c73" />
 
-
 **3.Pivot table**:
+
+Constructed **three dynamic pivot tables** to evaluate key customer matrics:
+
+*Comparing average income per purchase 
+
+*Analyzing buying habits across commute distances
+
+*Tracking total purchase volume by age group 
+
 
 **4.Interactive Dashboard & Visualization**:
