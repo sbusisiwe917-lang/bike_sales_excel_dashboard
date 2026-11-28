@@ -33,5 +33,6 @@ Constructed **three dynamic pivot tables** to evaluate key customer matrics:
 
 *Tracking total purchase volume by age group 
 
+<img width="651" height="587" alt="bike_sales_pivot_table" src="https://github.com/user-attachments/assets/2e2ea805-cda5-4c33-9e45-b06892578396" />
 
 **4.Interactive Dashboard & Visualization**:
