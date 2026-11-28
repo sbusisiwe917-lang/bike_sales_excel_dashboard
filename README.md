@@ -10,7 +10,15 @@ This analysis indentifies the demographic and behavioral profile of customers mo
 
 **1.Data cleaning and standardization**:
 
+*Audited and cleaned a raw bike sales dataset by identifying and removing duplicate entries,
+
+*Standardized currency and number formatting across financial fields for consistent reporting  and
+
+*Applied **Find and Replace** to resolve inconsistent text values across Marital Status, Gender and Commute Distance column.
+
 **2.Calculated field**:
+
+Created a calculated 
 
 **Cleaned data**:
 <img width="1844" height="681" alt="bike_sales_cleaned_data" src="https://github.com/user-attachments/assets/18d53fd7-66b2-4384-abdc-89b757955c73" />
