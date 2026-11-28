@@ -37,4 +37,7 @@ Constructed **three dynamic pivot tables** to evaluate key customer matrics:
 
 **4.Interactive Dashboard & Visualization**:
 
-Built an executive-ready excel dashboard integrating linked **pivot charts** and interactive **Slicers**(Marital Status, Education and Region) enabling stakeholders to dynamically filter and compare customer segments in real time
+Built an executive-ready excel dashboard integrating linked **pivot charts** and interactive **Slicers**(Marital Status, Education and Region) enabling stakeholders to dynamically filter and compare customer segments in real time.
+
+<img width="1065" height="625" alt="bike_sales_dashboard" src="https://github.com/user-attachments/assets/258d8c0b-5bca-4f83-ac05-3d209a844e92" />
+
