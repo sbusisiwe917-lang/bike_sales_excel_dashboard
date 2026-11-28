@@ -1,18 +1,21 @@
 # Bike Sales Excel Dashboard
 **Project overview**:
 
-This analysis indentifies the demographic and behavioral profile of customers most likely to purchase a bike.I used excel to audit raw customer and sales records to clean ,segment and built and interactive dashboard so stakeholders can compare purchasing patterns across groups.
+This analysis indentifies the demographic and behavioral profile of customers most likely to purchase a bike.I used excel to audit raw customer and sales records to clean ,segment and built an interactive dashboard so that stakeholders can compare purchasing patterns across groups.
 
 **Raw data**:
+<img width="1436" height="687" alt="bike_sales_raw_data" src="https://github.com/user-attachments/assets/08196217-8495-4b00-b0ef-590f3916589c" />
 
 **Project workflow**:
 
 **1.Data cleaning and standardization**:
 
-**2.Caculated field**:
+**2.Calculated field**:
 
 **Cleaned data**:
+<img width="1844" height="681" alt="bike_sales_cleaned_data" src="https://github.com/user-attachments/assets/18d53fd7-66b2-4384-abdc-89b757955c73" />
 
-**3.Pivot tabel**:
+
+**3.Pivot table**:
 
 **4.Interactive Dashboard & Visualization**:
