@@ -27,12 +27,14 @@ Created a calculated **Age Bracket** column using **nested =IF()** logical formu
 
 Constructed **three dynamic pivot tables** to evaluate key customer matrics:
 
-*Comparing average income per purchase 
+*Comparing average income per purchase ,
 
-*Analyzing buying habits across commute distances
+*Analyzing buying habits across commute distances,
 
-*Tracking total purchase volume by age group 
+*Tracking total purchase volume by age group .
 
 <img width="651" height="587" alt="bike_sales_pivot_table" src="https://github.com/user-attachments/assets/2e2ea805-cda5-4c33-9e45-b06892578396" />
 
 **4.Interactive Dashboard & Visualization**:
+
+Built an executive-ready excel dashboard integrating linked **pivot charts** and interactive **Slicers**(Marital Status, Education and Region) enabling stakeholders to dynamically filter and compare customer segments in real time
