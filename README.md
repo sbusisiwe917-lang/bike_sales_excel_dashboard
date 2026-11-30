@@ -68,6 +68,8 @@ Built an executive-ready excel dashboard integrating linked **pivot charts** and
 
 ***Adolescent** generated  8.1%(**39 purchases**)
 
+**Recommandations**:
+
 
 
 
