@@ -52,5 +52,13 @@ Built an executive-ready excel dashboard integrating linked **pivot charts** and
 
 *Female buyers averaging **55.774** vs **53.440** for non-buyers
 
+**Commute distance**
+
+Out of **418 purchases** 0-1 Mile (short distance commuters) generated **200 purchases**,
+
+The Outpacing distance **2-5 Miles** generated **95 purchases** and 
+
+**1-2 Miles** generated **77 purchases**
+
 
 
