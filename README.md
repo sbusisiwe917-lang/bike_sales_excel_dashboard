@@ -52,13 +52,23 @@ Built an executive-ready excel dashboard integrating linked **pivot charts** and
 
 *Female buyers averaging **55.774** vs **53.440** for non-buyers
 
-**Commute distance**
+**Commute distance**:
 
-Out of **418 purchases** 0-1 Mile (short distance commuters) generated **200 purchases**,
+*Out of **418 purchases** 0-1 Mile (short distance commuters) generated **200 purchases**,
 
-The Outpacing distance **2-5 Miles** generated **95 purchases** and 
+*The Outpacing distance **2-5 Miles** generated **95 purchases** and 
 
-**1-2 Miles** generated **77 purchases**
+***1-2 Miles** generated **77 purchases**
+
+**Purchased bike per age**
+
+*Grouping ages revealed that **Middle Age** customers nearly drive 80% of all sales which is **383** out of **481** purchases,
+
+*Whereas **Old** made 12.3% which is **59 purchases** and 
+
+***Adolescent** generated  8.1%(**39 purchases**)
+
+
 
 
 
