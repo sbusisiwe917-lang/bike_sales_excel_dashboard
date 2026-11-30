@@ -41,3 +41,15 @@ Built an executive-ready excel dashboard integrating linked **pivot charts** and
 
 <img width="1065" height="625" alt="bike_sales_dashboard" src="https://github.com/user-attachments/assets/258d8c0b-5bca-4f83-ac05-3d209a844e92" />
 
+**Key Findings**:
+
+Average income and purchasing behaviour:
+
+Customers who purchased a bike had a higher average income of **57,963** than non-buyers with **54,875**,
+
+The male buyers are averaging **60,124** vs **56,208** for non-buyers and
+
+Female buyers averaging **55,774** vs **53,440** for non-buyers
+
+
+
