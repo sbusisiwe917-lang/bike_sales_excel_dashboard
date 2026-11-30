@@ -39,17 +39,18 @@ Constructed **three dynamic pivot tables** to evaluate key customer matrics:
 
 Built an executive-ready excel dashboard integrating linked **pivot charts** and interactive **Slicers**(Marital Status, Education and Region) enabling stakeholders to dynamically filter and compare customer segments in real time.
 
-<img width="1065" height="625" alt="bike_sales_dashboard" src="https://github.com/user-attachments/assets/258d8c0b-5bca-4f83-ac05-3d209a844e92" />
+<img width="1203" height="692" alt="bike_sales_dashboard_v1" src="https://github.com/user-attachments/assets/d0edbab9-c4d1-40bc-9ee2-0951b275fe2b" />
+
 
 **Key Findings**:
 
-Average income and purchasing behaviour:
+**Average income and purchasing behaviour**:
 
-Customers who purchased a bike had a higher average income of **57,963** than non-buyers with **54,875**,
+*Customers who purchased a bike had a higher average income of **57.963** than non-buyers with **54.875**,
 
-The male buyers are averaging **60,124** vs **56,208** for non-buyers and
+*The male buyers are averaging **60.124** vs **56.208** for non-buyers and
 
-Female buyers averaging **55,774** vs **53,440** for non-buyers
+*Female buyers averaging **55.774** vs **53.440** for non-buyers
 
 
 
