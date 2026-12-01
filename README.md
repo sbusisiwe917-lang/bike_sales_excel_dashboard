@@ -23,9 +23,11 @@ Created a calculated **Age Bracket** column using **nested =IF()** logical formu
 **Cleaned data**:
 <img width="1844" height="681" alt="bike_sales_cleaned_data" src="https://github.com/user-attachments/assets/18d53fd7-66b2-4384-abdc-89b757955c73" />
 
+_Note on data labels: Please note that during **Find and Replace** standardization for Commute Distance column **10+ Miles** was inadvertently renamed to **More then 10 Miles** instead of **More than 10 Miles**. All underlying counts,averages,percentages and analysis remain accurate. _
+
 **3.Pivot table**:
 
-Constructed **three dynamic pivot tables** to evaluate key customer matrics:
+Constructed **three dynamic pivot tables** to evaluate key customer metrics:
 
 *Comparing average income per purchase ,
 
