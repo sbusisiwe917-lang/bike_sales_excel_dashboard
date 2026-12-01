@@ -48,13 +48,13 @@ Built an executive-ready excel dashboard integrating linked **pivot charts** and
 
 *Customers who purchased a bike had a higher average income of **57.963** than non-buyers with **54.875**,
 
-*The male buyers are averaging **60.124** vs **56.208** for non-buyers and
+*Male buyers are averaging **60.124** vs **56.208** for non-buyers and
 
 *Female buyers averaging **55.774** vs **53.440** for non-buyers
 
 **Commute distance**:
 
-*Out of **418 purchases** 0-1 Mile (short distance commuters) generated **200 purchases**,
+*Out of **418 purchases** 0-1 Miles (short distance commuters) generated **200 purchases**,
 
 *The Outpacing distance **2-5 Miles** generated **95 purchases** and 
 
@@ -70,7 +70,7 @@ Built an executive-ready excel dashboard integrating linked **pivot charts** and
 
 **Recommandations**:
 
-
+Target **Middle Age** commuters in the **0-1 Miles** bracket with commuter focused messaging and local promotions and filter the dashboard by **Region**, **Education**, and **Marital Status** before launching campaigns to match offers with each segments purchasing power.
 
 
 
