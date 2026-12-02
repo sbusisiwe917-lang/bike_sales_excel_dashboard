@@ -62,7 +62,7 @@ Built an executive-ready excel dashboard integrating linked **pivot charts** and
 
 ***1-2 Miles** generated **77 purchases**
 
-**Purchased bike per age**
+**Purchased bike per age**:
 
 *Grouping ages revealed that **Middle Age** customers nearly drive 80% of all sales which is **383** out of **481** purchases,
 
